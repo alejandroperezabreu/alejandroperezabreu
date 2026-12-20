@@ -13,13 +13,13 @@ Desarrollador full stack e IA aplicada, de Viladecans (Barcelona). Construyo IA 
 
 ## Stack
 
-TypeScript, JavaScript, Python y SQL · React, Next.js, Astro y Tailwind · Node.js, FastAPI, REST, PostgreSQL con Prisma e Inngest · OpenAI API, Anthropic SDK, Gemini, Vercel AI SDK y RAG · n8n y Make · Docker, Google Cloud, Linux, Git, Vercel y Vitest.
+TypeScript, JavaScript, Python y SQL · React, Next.js, Astro y Tailwind · Node.js, FastAPI, REST, PostgreSQL con Prisma e Inngest · Anthropic SDK, Gemini, Vercel AI SDK y RAG · n8n y Make · Docker, Google Cloud, Linux, Git, Vercel y Vitest.
 
 ## Enlaces
 
 - Web y proyectos: [alejandroperezabreu.com](https://alejandroperezabreu.com)
 - Blog: [alejandroperezabreu.com/blog](https://alejandroperezabreu.com/blog)
-- LinkedIn: [linkedin.com/in/alejandroperezabreu](https://www.linkedin.com/in/alejandroperezabreu)
+- LinkedIn: [linkedin.com/in/alejandroperezabreu](https://linkedin.com/in/alejandroperezabreu)
 - Contacto: alejandroperezabreu.dev@gmail.com
 
 ## In English
