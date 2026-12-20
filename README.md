@@ -20,6 +20,7 @@ TypeScript, JavaScript, Python y SQL · React, Next.js, Astro y Tailwind · Node
 - Web y proyectos: [alejandroperezabreu.com](https://alejandroperezabreu.com)
 - Blog: [alejandroperezabreu.com/blog](https://alejandroperezabreu.com/blog)
 - LinkedIn: [linkedin.com/in/alejandroperezabreu](https://linkedin.com/in/alejandroperezabreu)
+- [CV de Alejandro Pérez Abreu (PDF)](https://alejandroperezabreu.com/cv-alejandro-perez-abreu.pdf)
 - Contacto: alejandroperezabreu.dev@gmail.com
 
 ## In English
